@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: 招标透镜｜招标文件深度解析
+display_name_en: Tender Document Deep Analyst
+short_description: 深度解析招标文件与补遗，提取门槛、评分、合同风险和响应清单并标注出处
+description: 面向用户提供的招标/采购文件及澄清附件，按原文逐项梳理资格条件、采购范围、评分办法、响应材料、关键日期、合同要求和风险缺口，输出可回查的条款引用与响应清单；不推断未披露事实，不代替法律意见或投标决策。
+default_prompt: 使用 $tender-document-deep-analysis 深度解析我提供的招标文件和补遗，列出关键要求、原文出处、风险和逐项响应清单；区分文件事实与待确认事项。
+examples_zh:
+  - 深度解析我上传的招标文件，先给项目概览和关键日期，再列资格门槛、评分细则、废标风险及原文页码。
+  - 对照这份采购文件和补遗，标出发生变化的条款，按资格、技术、商务、报价和递交材料生成逐项响应清单。
+  - 帮我审阅这份招标文件中的合同条款和验收要求，区分原文义务、潜在风险和需要法务/项目经理确认的问题，不要替我判断法律结论。
+examples_en:
+  - Analyze the tender document I uploaded. Summarize key dates, eligibility gates, scoring rules, disqualification risks and source page references.
+  - Compare this procurement document with its addendum, identify changed clauses, and build a response checklist for eligibility, technical, commercial, pricing and submission materials.
+  - Review the contract and acceptance clauses in this tender, separating stated obligations, potential risks and questions for legal or project review without making legal conclusions.
+interface:
+  display_name: 招标透镜｜招标文件深度解析
+  short_description: 解析招标文件门槛、评分与合同条款，保留原文出处
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $tender-document-deep-analysis 对照招标文件及补遗，提取带出处的要求、风险和待办清单。
